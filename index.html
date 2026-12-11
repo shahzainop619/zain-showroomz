@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurum Motors | Luxury Cars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">AURUM <span>MOTORS</span></div>
+    <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#cars">Our Cars</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" onclick="toggleMenu()">☰</button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p>WELCOME TO AURUM MOTORS</p>
+        <h1>DRIVE YOUR<br><span>DREAMS.</span></h1>
+        <p>Discover the world's finest collection of luxury automobiles.</p>
+        <a href="#cars" class="btn">EXPLORE COLLECTION</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <p class="gold">ABOUT OUR SHOWROOM</p>
+    <h2>Luxury Is Not Just A Choice.<br>It's A Lifestyle.</h2>
+    <p>We bring together extraordinary vehicles, exceptional quality and premium customer service. Discover your dream car with Aurum Motors.</p>
+</section>
+
+<section class="cars" id="cars">
+    <p class="gold">OUR COLLECTION</p>
+    <h2>Featured <span>Vehicles</span></h2>
+
+    <input type="text" id="search" placeholder="Search your dream car..." oninput="searchCars()">
+
+    <div class="filters">
+        <button onclick="filterCars('all')">All</button>
+        <button onclick="filterCars('sport')">Sports</button>
+        <button onclick="filterCars('suv')">SUV</button>
+        <button onclick="filterCars('sedan')">Sedan</button>
+    </div>
+
+    <div class="car-grid" id="carGrid">
+
+        <div class="car-card" data-type="sport">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="Porsche 911">
+            <h3>Porsche 911</h3>
+            <p>2024 | Automatic | Petrol</p>
+            <h4>PKR 8.9 Crore</h4>
+            <button onclick="bookCar('Porsche 911')">Book Now</button>
+        </div>
+
+        <div class="car-card" data-type="suv">
+            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800" alt="Range Rover">
+            <h3>Range Rover Sport</h3>
+            <p>2024 | Automatic | Hybrid</p>
+            <h4>PKR 7.5 Crore</h4>
+            <button onclick="bookCar('Range Rover Sport')">Book Now</button>
+        </div>
+
+        <div class="car-card" data-type="sedan">
+            <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=800" alt="Mercedes">
+            <h3>Mercedes S-Class</h3>
+            <p>2024 | Automatic | Petrol</p>
+            <h4>PKR 6.8 Crore</h4>
+            <button onclick="bookCar('Mercedes S-Class')">Book Now</button>
+        </div>
+
+        <div class="car-card" data-type="sport">
+            <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?w=800" alt="Ferrari">
+            <h3>Ferrari Roma</h3>
+            <p>2023 | Automatic | Petrol</p>
+            <h4>PKR 12.5 Crore</h4>
+            <button onclick="bookCar('Ferrari Roma')">Book Now</button>
+        </div>
+
+        <div class="car-card" data-type="suv">
+            <img src="https://images.unsplash.com/photo-1517899790295-3c1b5c7f2c3b?w=800" alt="BMW X7">
+            <h3>BMW X7</h3>
+            <p>2024 | Automatic | Petrol</p>
+            <h4>PKR 5.9 Crore</h4>
+            <button onclick="bookCar('BMW X7')">Book Now</button>
+        </div>
+
+        <div class="car-card" data-type="sedan">
+            <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800" alt="Audi A8">
+            <h3>Audi A8</h3>
+            <p>2023 | Automatic | Petrol</p>
+            <h4>PKR 4.7 Crore</h4>
+            <button onclick="bookCar('Audi A8')">Book Now</button>
+        </div>
+
+    </div>
+    <p class="note">*Prices are illustrative estimates. Confirm actual prices and availability before purchase.</p>
+</section>
+
+<section class="contact" id="contact">
+    <p class="gold">GET IN TOUCH</p>
+    <h2>Book Your Dream Car</h2>
+
+    <form id="bookingForm">
+        <input type="text" id="name" placeholder="Your Full Name" required>
+        <input type="email" id="email" placeholder="Your Email Address" required>
+        <input type="tel" id="phone" placeholder="Your Phone Number" required>
+        <select id="vehicle" required>
+            <option value="">Select Your Car</option>
+            <option>Porsche 911</option>
+            <option>Range Rover Sport</option>
+            <option>Mercedes S-Class</option>
+            <option>Ferrari Roma</option>
+            <option>BMW X7</option>
+            <option>Audi A8</option>
+        </select>
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">SUBMIT BOOKING</button>
+    </form>
+    <p id="status"></p>
+</section>
+
+<footer>
+    <h2>AURUM <span>MOTORS</span></h2>
+    <p>Luxury Cars. Extraordinary Experience.</p>
+    <p>Karachi, Pakistan</p>
+    <p>© 2026 Aurum Motors. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
